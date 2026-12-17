@@ -1,0 +1,10 @@
+{
+  "id": "com.ghost.pdfviewer",
+  "name": "PDF Viewer",
+  "version": "2.1.0",
+  "entryClass": "com.ghost.pdfviewer.PdfViewerPlugin",
+  "description": "Tap a PDF in the file manager to read it: pinch zoom, double-tap zoom, fast scroller, night mode and go-to-page.",
+  "author": "HanzoDev",
+  "minHostVersion": 1,
+  "icon": "icon.png"
+}

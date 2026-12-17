@@ -1,0 +1,5 @@
+{
+  "devname": "HanzoDev",
+  "icon": "icon.png",
+  "note": "## PDF Viewer\n- Tap any .pdf file in the file manager to open it\n- Pinch to zoom, double-tap to zoom in/out, drag to pan\n- Sharp text at any zoom level (re-rendered at the current zoom)\n- Fast scroller with a page bubble, tap the page pill to jump to a page\n- Night mode, fit-width button, remembers your last page per file\n- Switch between vertical scrolling and horizontal page-by-page swiping with the layout button"
+}
