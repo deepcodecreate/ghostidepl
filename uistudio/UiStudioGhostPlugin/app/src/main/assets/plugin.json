@@ -1,0 +1,8 @@
+{
+  "id": "ir.ghostide.uistudio",
+  "name": "UI Studio",
+  "version": "1.1.0",
+  "entryClass": "ir.ghostide.uistudio.UiStudioPlugin",
+  "description": "Full UI Designer inside a bottom sheet: solid/gradient fills, per-corner radius, per-side stroke, elevation & shadow, padding/margin/size, ripple and click effects, 30 templates, saved projects, recent colors, canvas background. Generates Java + shape XML. Every color of the panel comes straight from M3Theme.",
+  "minHostVersion": 1
+}

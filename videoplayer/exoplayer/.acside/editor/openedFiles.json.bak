@@ -1,0 +1,20 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/exoplayer/settings.gradle",
+      "selection": {
+        "end": {
+          "column": 46,
+          "index": 366,
+          "line": 14
+        },
+        "start": {
+          "column": 46,
+          "index": 366,
+          "line": 14
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/AndroidIDEProjects/exoplayer/settings.gradle"
+}

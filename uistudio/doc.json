@@ -1,0 +1,4 @@
+{
+  "devname": "Ghost",
+  "note": "## UI Studio \n - Design an Android view in a bottom sheet panel \n - Generates clean Java + XML using M3 theme colors \n - Files are written to /storage/emulated/0/DD/"
+}
