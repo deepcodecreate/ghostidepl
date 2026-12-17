@@ -10,22 +10,13 @@ import android.net.Uri;
 import android.os.Bundle;
 
 import androidx.activity.ComponentActivity;
+import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.ActivityResultRegistry;
 import androidx.activity.result.contract.ActivityResultContracts;
 
 import java.io.InputStream;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/**
- * Picks an image from the gallery.
- *
- * <p>The plugin's UI is a {@code View} inside the host's editor screen, so it cannot use {@code
- * startActivityForResult} on its own. Instead the current resumed {@link Activity} is tracked via
- * an {@link Application.ActivityLifecycleCallbacks} hook, and the picker is launched through that
- * activity's {@link ActivityResultRegistry} (the host's activities are {@code AppCompatActivity},
- * i.e. {@code ComponentActivity}s, which expose it). The system document picker (SAF) is used so
- * no storage permission is needed and every Android version is supported.
- */
 public final class ImagePicker {
 
   private static final AtomicInteger COUNTER = new AtomicInteger();
@@ -73,7 +64,6 @@ public final class ImagePicker {
     return currentActivity;
   }
 
-  /** Launches the document picker. The callback is invoked on the main thread with the URI. */
   public static void pick(Context context, PickerCallback callback) {
     Activity activity = currentActivity;
     if (activity == null) {
@@ -91,26 +81,28 @@ public final class ImagePicker {
     intent.putExtra(Intent.EXTRA_MIME_TYPES, new String[] {"image/png", "image/jpeg", "image/webp", "image/gif"});
 
     String key = "thememaker_pick_" + COUNTER.incrementAndGet();
-    ActivityResultRegistry registry = ((ComponentActivity) activity).getActivityResultRegistry();
-    ActivityResultContracts.StartActivityForResult contract = new ActivityResultContracts.StartActivityForResult();
+    ComponentActivity host = (ComponentActivity) activity;
+    ActivityResultRegistry registry = host.getActivityResultRegistry();
+    ActivityResultContracts.StartActivityForResult contract =
+        new ActivityResultContracts.StartActivityForResult();
 
-    registry.register(
-        key,
-        activity,
-        contract,
-        result -> {
-          registry.unregister(key);
-          if (result.getResultCode() == Activity.RESULT_OK && result.getData() != null) {
-            callback.onPicked(result.getData().getData());
-          } else {
-            callback.onCancel();
-          }
-        });
+    ActivityResultLauncher<Intent> launcher =
+        registry.register(
+            key,
+            host,
+            contract,
+            result -> {
+              registry.unregister(key);
+              if (result.getResultCode() == Activity.RESULT_OK && result.getData() != null) {
+                callback.onPicked(result.getData().getData());
+              } else {
+                callback.onCancel();
+              }
+            });
 
-    registry.launch(key, contract.createIntent(context, intent), 0);
+    launcher.launch(intent);
   }
 
-  /** Decodes a picked image, down-sampled to at most {@code maxPixels} on the longest side. */
   public static Bitmap decodeBitmap(Context context, Uri uri, int maxPixels) {
     try (InputStream in = context.getContentResolver().openInputStream(uri)) {
       if (in == null) {

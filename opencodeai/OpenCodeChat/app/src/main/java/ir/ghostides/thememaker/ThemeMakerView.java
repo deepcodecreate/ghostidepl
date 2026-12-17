@@ -24,6 +24,8 @@ import java.util.Locale;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
+import com.opencode.chat.R;
+
 import ir.ghostides.thememaker.palette.Colors;
 import ir.ghostides.thememaker.palette.Palette;
 import ir.ghostides.thememaker.palette.PaletteExtractor;
@@ -35,11 +37,6 @@ import ir.hanzodev1375.ghostide.ide.ui.api.EditorHost;
 import ir.hanzodev1375.ghostide.ide.ui.api.IdeHostServices;
 import ir.hanzodev1375.ghostide.plugin.api.PluginContext;
 
-/**
- * The Theme Maker panel: pick an image, it extracts a palette and builds a full GhostIDE theme
- * (activity / editor / widget), which can be applied right away, saved into the open project as a
- * JSON theme file, or exported.
- */
 public final class ThemeMakerView {
 
   private final Context context;
@@ -87,8 +84,6 @@ public final class ThemeMakerView {
     return root;
   }
 
-  // ---- actions ----------------------------------------------------------
-
   private void pickImage() {
     setStatus("pick an image…");
     ImagePicker.pick(
@@ -120,7 +115,7 @@ public final class ThemeMakerView {
               context, uri, "theme_image_" + System.currentTimeMillis())
               .getAbsolutePath();
     } catch (Exception ignored) {
-      // the image stays optional; the palette is what matters
+
     }
     final String path = imagePath;
     final Bitmap bmp = bitmap;
@@ -214,8 +209,6 @@ public final class ThemeMakerView {
       setStatus("export failed: " + e.getMessage());
     }
   }
-
-  // ---- helpers ----------------------------------------------------------
 
   private String currentName() {
     String n = nameInput.getText().toString().trim();
