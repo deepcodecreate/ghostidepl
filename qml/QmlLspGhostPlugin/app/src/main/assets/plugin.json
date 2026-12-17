@@ -1,0 +1,9 @@
+{
+  "id": "ir.ghostide.qmllsp",
+  "name": "QML LSP",
+  "version": "1.0.1",
+  "entryClass": "ir.ghostide.qmllsp.QmlLspPlugin",
+  "description": "Adds QML language support from the official Qt language server (qmlls) running inside the sandboxed Linux rootfs: completion, qmllint diagnostics, go to definition, find usages, rename, hover documentation and formatting for .qml files.",
+  "minHostVersion": 0,
+  "icon": "qmlicon.png"
+}

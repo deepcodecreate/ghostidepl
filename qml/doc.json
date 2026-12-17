@@ -1,0 +1,5 @@
+{
+  "devname": "Ghost",
+  "icon": "qmlicon.png",
+  "note": "## QML Language Server\n - Bundled TextMate grammar (`source.qml`): `.qml` files are coloured the moment they open, no server needed\n - Runs the official standalone Qt `qmlls` inside the rootfs, no Qt installation or build directory needed\n - Completion, diagnostics, go to definition, find usages, rename, hover, folding, semantic tokens and formatting\n - Picks the arm64 or x64 build to match the device, and falls back to a self-contained static server when qmlls cannot start there\n - 32-bit rootfs installs the distro's native qmlls package"
+}
