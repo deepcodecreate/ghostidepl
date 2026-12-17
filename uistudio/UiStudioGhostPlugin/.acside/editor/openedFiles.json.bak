@@ -1,0 +1,20 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/apk/ghostideplugins-main/uistudio/UiStudioGhostPlugin/app/src/main/java/ir/ghostide/uistudio/util/M3.java",
+      "selection": {
+        "end": {
+          "column": 34,
+          "index": 1115,
+          "line": 55
+        },
+        "start": {
+          "column": 34,
+          "index": 1115,
+          "line": 55
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/apk/ghostideplugins-main/uistudio/UiStudioGhostPlugin/app/src/main/java/ir/ghostide/uistudio/util/M3.java"
+}
