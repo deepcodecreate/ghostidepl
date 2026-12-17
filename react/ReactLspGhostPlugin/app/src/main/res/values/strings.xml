@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="react_run_command_title">Run React</string>
+  <string name="react_run_command_description">Run a React project or component in the terminal</string>
+  <string name="react_icon_label">Run React</string>
+  <string name="react_no_project">No React project or file found; open a .jsx/.tsx file or a React project</string>
+  <string name="react_no_script">No runnable script (dev/start) found in package.json</string>
+  <string name="react_running_project">Running the React project with “%1$s run %2$s” in the terminal</string>
+  <string name="react_path_unknown">File path is unknown</string>
+  <string name="react_harness_failed">Failed to create the temporary project: %1$s</string>
+  <string name="react_preview_running">Building the React preview and starting Vite in the terminal</string>
+  <string name="react_bundling">Bundling and running the file with esbuild in the terminal</string>
+  <string name="react_sync_title">React dependencies</string>
+  <string name="react_sync_message">Installing dependencies…</string>
+  <string name="react_sync_failed">Sync failed</string>
+  <string name="react_sync_confirm_message">package.json changed. Install the React dependencies now?</string>
+  <string name="react_sync_confirm_yes">Install</string>
+  <string name="react_sync_confirm_no">Cancel</string>
+  <string name="react_setup_title">Install React language server (TypeScript)</string>
+  <string name="react_setup_description">Installs Node.js, typescript, typescript-language-server and React type packages inside the proot rootfs. Provides completion, diagnostics, hover, JSX support and go-to-definition for .tsx/.jsx/.ts/.js files.</string>
+</resources>

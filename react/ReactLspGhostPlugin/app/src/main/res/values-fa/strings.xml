@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="react_run_command_title">اجرای React</string>
+  <string name="react_run_command_description">اجرای پروژه یا کامپوننت React در ترمینال</string>
+  <string name="react_icon_label">اجرای React</string>
+  <string name="react_no_project">فایل یا پروژهٔ React پیدا نشد؛ یک فایل .jsx/.tsx یا پروژهٔ React باز کن</string>
+  <string name="react_no_script">در package.json اسکریپتی برای اجرا (dev/start) پیدا نشد</string>
+  <string name="react_running_project">اجرای پروژهٔ React با «%1$s run %2$s» در ترمینال</string>
+  <string name="react_path_unknown">مسیر فایل مشخص نیست</string>
+  <string name="react_harness_failed">ساخت پروژهٔ موقت ناموفق بود: %1$s</string>
+  <string name="react_preview_running">ساخت پیش‌نمایش React و اجرای Vite در ترمینال</string>
+  <string name="react_bundling">باندل و اجرای فایل با esbuild در ترمینال</string>
+  <string name="react_sync_title">همگام‌سازی وابستگی‌های React</string>
+  <string name="react_sync_message">در حال نصب وابستگی‌ها…</string>
+  <string name="react_sync_failed">همگام‌سازی ناموفق بود</string>
+  <string name="react_sync_confirm_message">فایل package.json تغییر کرد. وابستگی‌های React همین حالا نصب شوند؟</string>
+  <string name="react_sync_confirm_yes">نصب</string>
+  <string name="react_sync_confirm_no">لغو</string>
+  <string name="react_setup_title">نصب سرور زبان React (TypeScript)</string>
+  <string name="react_setup_description">نصب Node.js، typescript، typescript-language-server و بسته‌های تایپ React داخل روت‌فایل proot؛ تکمیل خودکار، تشخیص خطا، hover، پشتیبانی JSX و go-to-definition برای فایل‌های .tsx/.jsx/.ts/.js.</string>
+</resources>
