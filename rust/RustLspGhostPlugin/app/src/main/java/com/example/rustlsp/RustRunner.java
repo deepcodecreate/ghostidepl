@@ -2,6 +2,7 @@ package com.example.rustlsp;
 
 import java.io.File;
 import java.util.Set;
+import java.util.function.Consumer;
 
 import ir.hanzodev1375.ghostide.ide.ui.api.CodeRunnerHost;
 import ir.hanzodev1375.ghostide.ide.ui.api.IdeHostServices;
@@ -70,6 +71,11 @@ public final class RustRunner implements CodeRunnerHost {
   public boolean isSupported(String filePath) {
     if (filePath == null) return false;
     return EXTENSIONS.contains(getExtension(filePath));
+  }
+
+  @Override
+  public ExecResult exec(String command, Consumer<String> onOutputLine) {
+    return host().exec(command, onOutputLine);
   }
 
   private CodeRunnerHost host() {
