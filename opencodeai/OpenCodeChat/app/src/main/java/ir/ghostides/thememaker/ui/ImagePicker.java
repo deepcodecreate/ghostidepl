@@ -16,6 +16,7 @@ import androidx.activity.result.contract.ActivityResultContracts;
 
 import java.io.InputStream;
 import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicReference;
 
 public final class ImagePicker {
 
@@ -86,13 +87,17 @@ public final class ImagePicker {
     ActivityResultContracts.StartActivityForResult contract =
         new ActivityResultContracts.StartActivityForResult();
 
+    AtomicReference<ActivityResultLauncher<Intent>> holder = new AtomicReference<>();
     ActivityResultLauncher<Intent> launcher =
         registry.register(
             key,
             host,
             contract,
             result -> {
-              registry.unregister(key);
+              ActivityResultLauncher<Intent> self = holder.get();
+              if (self != null) {
+                self.unregister();
+              }
               if (result.getResultCode() == Activity.RESULT_OK && result.getData() != null) {
                 callback.onPicked(result.getData().getData());
               } else {
@@ -100,6 +105,7 @@ public final class ImagePicker {
               }
             });
 
+    holder.set(launcher);
     launcher.launch(intent);
   }
 
