@@ -1,0 +1,9 @@
+{
+  "id": "ir.ghostide.ninjalsp",
+  "name": "Ninja LSP",
+  "version": "1.4.0",
+  "entryClass": "ir.ghostide.ninjalsp.NinjaLspPlugin",
+  "description": "Adds NinjaLang support for .ninja files: a bundled TextMate grammar (source.ninja) with language configuration for syntax highlighting, brackets and comment toggling, plus the real NinjaLang LSP server (Java 17, LSP4J) with diagnostics (parse, type, unused imports and unused locals), completion (including the resource names of res/values inside stringres and colourres), member completion, automatic stdlib imports plus a Fix imports action, hover, document symbols, go-to-definition and whole-document formatting, and a Run button in the editor toolbar plus a Run command and code action that execute the open file in the terminal. The compiler core and server jars are bundled; LSP4J and Gson are fetched from Maven Central during setup.",
+  "minHostVersion": 0,
+  "icon": "ninjalsp.png"
+}

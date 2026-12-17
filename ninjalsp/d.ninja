@@ -1,0 +1,36 @@
+import screen in {Screen}
+import window in {Window}
+import colors in {Colors}
+import row in {Row}
+import box in {Box}
+import stylestate in {StyleState}
+import animation in {slideUp}
+import text in {Text}
+import column in {Column}
+import image in {Image}
+
+fun main(){
+    runApp(Myapp())
+}
+
+class Myapp : Screen{
+    fun build(){
+        var win = Window()
+        win.setFullscreen(true)
+        win.navigationBarColor = Colors.blue
+        win.setStatusBarColor = Colors.green
+        Row(width:StyleState.match(),padding:20){
+            Column(
+            padding: 2,width: StyleState.wrap(),height: StyleState.wrap()
+            ){
+                slideUp(
+                Image()
+                )
+            }
+        }
+        Box(width: StyleState.match(),padding: 2,height: StyleState.warp()){
+            slideUp(Text(text: "Hello"))
+        }
+    }
+
+}
