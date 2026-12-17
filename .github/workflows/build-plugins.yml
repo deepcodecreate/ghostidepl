@@ -1,0 +1,80 @@
+name: Build Plugin GPLs
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+concurrency:
+  group: build-plugin-gpls-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android SDK packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager --install "platforms;android-36" "build-tools;37.0.0" "platform-tools"
+
+      - name: Cache Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('*/gradle/wrapper/gradle-wrapper.properties', '*/*/gradle/wrapper/gradle-wrapper.properties') }}
+          restore-keys: |
+            gradle-${{ runner.os }}-
+
+      - name: Build all plugins
+        run: python3 build_all_plugins.py
+
+      - name: Upload GPL files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ghost-plugins-gpl
+          path: gpl_output/*.gpl
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Commit generated GPL files (github-actions bot)
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- '*.gpl' ':(exclude)gpl_output/**'
+          if git diff --cached --quiet; then
+            echo "No GPL changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: update plugin GPL builds [skip ci]"
+          git push
+
+      - name: Upload build logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ghost-plugins-build-logs
+          path: build_logs/*.log
+          if-no-files-found: ignore
+          retention-days: 7
