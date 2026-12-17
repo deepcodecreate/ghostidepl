@@ -1,0 +1,9 @@
+{
+  "id": "ir.ghostide.exoplayer",
+  "name": "Video Player",
+  "version": "1.0.0",
+  "entryClass": "ir.ghostide.exoplayer.ExoPlayerPlugin",
+  "description": "Full-screen ExoPlayer for local videos and streams (HLS / DASH / RTSP). Folder playlist, resume, subtitles with Persian/Arabic encoding fix, track selection, gestures and picture modes.",
+  "minHostVersion": 1,
+  "icon": "icon.png"
+}
