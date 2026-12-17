@@ -1,0 +1,1574 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Ninja",
+  "scopeName": "source.ninja",
+  "fileTypes": [
+    "ninja"
+  ],
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#package"
+    },
+    {
+      "include": "#import"
+    },
+    {
+      "include": "#typealias"
+    },
+    {
+      "include": "#annotation"
+    },
+    {
+      "include": "#class-declaration"
+    },
+    {
+      "include": "#function-declaration"
+    },
+    {
+      "include": "#constructor-declaration"
+    },
+    {
+      "include": "#const-declaration"
+    },
+    {
+      "include": "#variable-declaration"
+    },
+    {
+      "include": "#accessor"
+    },
+    {
+      "include": "#property-declaration"
+    },
+    {
+      "include": "#expression"
+    }
+  ],
+  "repository": {
+    "doc-tags": {
+      "patterns": [
+        {
+          "match": "(\\{)(@\\w+)(?:\\s+([^}\\n]*))?(\\})",
+          "name": "meta.tag.inline.documentation.ninja",
+          "captures": {
+            "1": {
+              "name": "punctuation.definition.tag.begin.ninja"
+            },
+            "2": {
+              "name": "keyword.other.documentation.ninja"
+            },
+            "3": {
+              "name": "markup.inline.raw.ninja"
+            },
+            "4": {
+              "name": "punctuation.definition.tag.end.ninja"
+            }
+          }
+        },
+        {
+          "match": "(@(?:param|property|throws|throw))\\b(?:\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*))?",
+          "captures": {
+            "1": {
+              "name": "keyword.other.documentation.ninja"
+            },
+            "2": {
+              "name": "variable.parameter.documentation.ninja"
+            }
+          }
+        },
+        {
+          "match": "@(?:return|returns|see|since|author|deprecated|example|sample|constructor|receiver|suppress)\\b",
+          "name": "keyword.other.documentation.ninja"
+        },
+        {
+          "match": "\\b(?:TODO|FIXME|XXX|HACK|BUG|NOTE|OPTIMIZE)\\b:?",
+          "name": "keyword.other.todo.ninja"
+        }
+      ]
+    },
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.block.empty.ninja",
+          "match": "/\\*\\*/",
+          "captures": {
+            "1": {
+              "name": "punctuation.definition.comment.ninja"
+            }
+          }
+        },
+        {
+          "name": "comment.block.documentation.ninja",
+          "begin": "/\\*\\*(?!/)",
+          "end": "\\*/",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.comment.begin.ninja"
+            }
+          },
+          "endCaptures": {
+            "0": {
+              "name": "punctuation.definition.comment.end.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#doc-tags"
+            },
+            {
+              "include": "#block-comment-nested"
+            }
+          ]
+        },
+        {
+          "name": "comment.block.ninja",
+          "begin": "/\\*",
+          "end": "\\*/",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.comment.begin.ninja"
+            }
+          },
+          "endCaptures": {
+            "0": {
+              "name": "punctuation.definition.comment.end.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#block-comment-nested"
+            },
+            {
+              "match": "\\b(?:TODO|FIXME|XXX|HACK|BUG|NOTE|OPTIMIZE)\\b:?",
+              "name": "keyword.other.todo.ninja"
+            }
+          ]
+        },
+        {
+          "name": "comment.line.documentation.ninja",
+          "begin": "///",
+          "end": "$",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.comment.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#doc-tags"
+            }
+          ]
+        },
+        {
+          "name": "comment.line.double-slash.ninja",
+          "begin": "//",
+          "end": "$",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.comment.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "match": "\\b(?:TODO|FIXME|XXX|HACK|BUG|NOTE|OPTIMIZE)\\b:?",
+              "name": "keyword.other.todo.ninja"
+            }
+          ]
+        }
+      ]
+    },
+    "block-comment-nested": {
+      "name": "comment.block.ninja",
+      "begin": "/\\*",
+      "end": "\\*/",
+      "beginCaptures": {
+        "0": {
+          "name": "punctuation.definition.comment.begin.ninja"
+        }
+      },
+      "endCaptures": {
+        "0": {
+          "name": "punctuation.definition.comment.end.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#block-comment-nested"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.ninja",
+          "begin": "\"",
+          "end": "(\")|((?<!\\\\)$)",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.begin.ninja"
+            }
+          },
+          "endCaptures": {
+            "1": {
+              "name": "punctuation.definition.string.end.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "match": "\\\\(?:[ntrbf0\\\\'\\\"]|.)",
+              "name": "constant.character.escape.ninja"
+            },
+            {
+              "match": "\\\\$",
+              "name": "constant.character.escape.continuation.ninja"
+            }
+          ]
+        },
+        {
+          "name": "string.quoted.single.ninja",
+          "begin": "'",
+          "end": "(')|((?<!\\\\)$)",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.begin.ninja"
+            }
+          },
+          "endCaptures": {
+            "1": {
+              "name": "punctuation.definition.string.end.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "match": "\\\\(?:[ntrbf0\\\\'\\\"]|.)",
+              "name": "constant.character.escape.ninja"
+            },
+            {
+              "match": "\\\\$",
+              "name": "constant.character.escape.continuation.ninja"
+            }
+          ]
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "match": "(?<![\\w$])0[xX][0-9a-fA-F_]+(?![\\w$])",
+          "name": "constant.numeric.integer.hexadecimal.ninja"
+        },
+        {
+          "match": "(?<![\\w$])0[bB][01_]+(?![\\w$])",
+          "name": "constant.numeric.integer.binary.ninja"
+        },
+        {
+          "match": "(?<![\\w$])(?:\\d[\\d_]*\\.\\d[\\d_]*(?:[eE][+-]?\\d[\\d_]*)?|\\d[\\d_]*[eE][+-]?\\d[\\d_]*)[fFlL]?(?![\\w$])",
+          "name": "constant.numeric.float.decimal.ninja"
+        },
+        {
+          "match": "(?<![\\w$])\\d[\\d_]*[fF](?![\\w$])",
+          "name": "constant.numeric.float.decimal.ninja"
+        },
+        {
+          "match": "(?<![\\w$])\\d[\\d_]*[lL]?(?![\\w$])",
+          "name": "constant.numeric.integer.decimal.ninja"
+        }
+      ]
+    },
+    "language-constants": {
+      "patterns": [
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])true(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "constant.language.boolean.true.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])false(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "constant.language.boolean.false.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])null(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "constant.language.null.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])this(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "variable.language.this.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])super(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "variable.language.super.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])it(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "variable.language.it.ninja"
+        }
+      ]
+    },
+    "variance": {
+      "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:in|out)(?![A-Za-z_$\u0080-\uffff0-9])",
+      "name": "storage.modifier.variance.ninja"
+    },
+    "type-core": {
+      "patterns": [
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:any|str|int32|int64|int|float|bool|unit|void|object)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "storage.type.primitive.ninja"
+        },
+        {
+          "match": "\\?",
+          "name": "keyword.operator.nullable.ninja"
+        },
+        {
+          "name": "meta.type.parameters.ninja",
+          "begin": "<",
+          "end": ">",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.typeparameters.begin.ninja"
+            }
+          },
+          "endCaptures": {
+            "0": {
+              "name": "punctuation.definition.typeparameters.end.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#variance"
+            },
+            {
+              "include": "#type"
+            }
+          ]
+        },
+        {
+          "match": "\\.",
+          "name": "punctuation.accessor.ninja"
+        },
+        {
+          "match": "[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*",
+          "name": "entity.name.type.ninja"
+        },
+        {
+          "match": ",",
+          "name": "punctuation.separator.comma.ninja"
+        }
+      ]
+    },
+    "type": {
+      "patterns": [
+        {
+          "match": "->",
+          "name": "storage.type.function.arrow.ninja"
+        },
+        {
+          "name": "meta.type.function.ninja",
+          "begin": "\\(",
+          "end": "\\)",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.section.parens.begin.ninja"
+            }
+          },
+          "endCaptures": {
+            "0": {
+              "name": "punctuation.section.parens.end.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#type"
+            }
+          ]
+        },
+        {
+          "include": "#type-core"
+        }
+      ]
+    },
+    "type-annotation": {
+      "name": "meta.type.annotation.ninja",
+      "begin": "(:)(?!:)\\s*",
+      "end": "(?=[=,;){}\\]])|$",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.separator.colon.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#comments"
+        },
+        {
+          "include": "#type"
+        }
+      ]
+    },
+    "generics-inline": {
+      "patterns": [
+        {
+          "match": "[<>]",
+          "name": "punctuation.definition.typeparameters.ninja"
+        },
+        {
+          "include": "#variance"
+        },
+        {
+          "include": "#type"
+        }
+      ]
+    },
+    "modifiers": {
+      "patterns": [
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:public|private|protected|internal)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "storage.modifier.access.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:open|abstract|final|override|sync|async)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "storage.modifier.ninja"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:if|else|when)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "keyword.control.conditional.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:while|do|for|break|continue)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "keyword.control.loop.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:return|yield)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "keyword.control.flow.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:try|catch|finally|throw)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "keyword.control.exception.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])await(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "keyword.control.await.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])shr(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "keyword.operator.bitwise.shift.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:in|is|as|by|where|out)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "keyword.operator.expression.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:import|package|typealias)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "keyword.other.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:class|modelclass|interface|enum|object)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "storage.type.class.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])companion(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "storage.modifier.companion.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:fun|constructor|init)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "storage.type.function.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:val|var|let)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "storage.type.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])const(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "storage.modifier.const.ninja"
+        }
+      ]
+    },
+    "annotation": {
+      "match": "(@)([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?:\\.[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)*)",
+      "name": "meta.annotation.ninja",
+      "captures": {
+        "1": {
+          "name": "punctuation.definition.annotation.ninja"
+        },
+        "2": {
+          "name": "storage.type.annotation.ninja"
+        }
+      }
+    },
+    "package": {
+      "match": "^\\s*(package)(?![A-Za-z_$\u0080-\uffff0-9])\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?:\\.[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)*)",
+      "captures": {
+        "1": {
+          "name": "keyword.other.package.ninja"
+        },
+        "2": {
+          "patterns": [
+            {
+              "match": "[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*",
+              "name": "entity.name.namespace.ninja"
+            },
+            {
+              "match": "\\.",
+              "name": "punctuation.separator.namespace.ninja"
+            }
+          ]
+        }
+      }
+    },
+    "import": {
+      "match": "^\\s*(import)(?![A-Za-z_$\u0080-\uffff0-9])\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?:\\.[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)*)(?:\\.(\\*))?(?:\\s+(in)\\s*(\\{)([^}\\n]*)(\\}))?",
+      "captures": {
+        "1": {
+          "name": "keyword.other.import.ninja"
+        },
+        "2": {
+          "patterns": [
+            {
+              "match": "[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*",
+              "name": "entity.name.namespace.ninja"
+            },
+            {
+              "match": "\\.",
+              "name": "punctuation.separator.namespace.ninja"
+            }
+          ]
+        },
+        "3": {
+          "name": "keyword.operator.wildcard.ninja"
+        },
+        "4": {
+          "name": "keyword.operator.expression.ninja"
+        },
+        "5": {
+          "name": "punctuation.definition.block.begin.ninja"
+        },
+        "6": {
+          "patterns": [
+            {
+              "match": "\\bas\\b",
+              "name": "keyword.operator.expression.ninja"
+            },
+            {
+              "match": "\\b[A-Z][\\w$]*",
+              "name": "entity.name.type.ninja"
+            },
+            {
+              "match": "[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*",
+              "name": "entity.name.function.ninja"
+            },
+            {
+              "match": ",",
+              "name": "punctuation.separator.comma.ninja"
+            }
+          ]
+        },
+        "7": {
+          "name": "punctuation.definition.block.end.ninja"
+        }
+      }
+    },
+    "typealias": {
+      "name": "meta.typealias.ninja",
+      "begin": "(?<![A-Za-z_$\u0080-\uffff0-9.])(typealias)(?![A-Za-z_$\u0080-\uffff0-9])(?:\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*))?",
+      "end": "$",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.other.typealias.ninja"
+        },
+        "2": {
+          "name": "entity.name.type.alias.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#comments"
+        },
+        {
+          "match": "=(?!=)",
+          "name": "keyword.operator.assignment.ninja"
+        },
+        {
+          "include": "#generics-inline"
+        },
+        {
+          "include": "#type"
+        }
+      ]
+    },
+    "parameter-list": {
+      "name": "meta.parameters.ninja",
+      "begin": "\\(",
+      "end": "\\)",
+      "beginCaptures": {
+        "0": {
+          "name": "punctuation.section.parameters.begin.ninja"
+        }
+      },
+      "endCaptures": {
+        "0": {
+          "name": "punctuation.section.parameters.end.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#comments"
+        },
+        {
+          "include": "#annotation"
+        },
+        {
+          "include": "#modifiers"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:val|var|let|const)(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "storage.type.ninja"
+        },
+        {
+          "begin": "([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)\\s*(:)(?!:)\\s*",
+          "end": "(?=[,)=])",
+          "beginCaptures": {
+            "1": {
+              "name": "variable.parameter.ninja"
+            },
+            "2": {
+              "name": "punctuation.separator.colon.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#comments"
+            },
+            {
+              "include": "#type"
+            }
+          ]
+        },
+        {
+          "begin": "=(?!=)",
+          "end": "(?=[,)])",
+          "name": "meta.parameter.default.ninja",
+          "beginCaptures": {
+            "1": {
+              "name": "keyword.operator.assignment.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#expression"
+            }
+          ]
+        },
+        {
+          "match": "[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?=\\s*[,)=])",
+          "name": "variable.parameter.ninja"
+        },
+        {
+          "match": ",",
+          "name": "punctuation.separator.comma.ninja"
+        }
+      ]
+    },
+    "class-declaration": {
+      "patterns": [
+        {
+          "name": "meta.class.declaration.ninja",
+          "begin": "(?<![A-Za-z_$\u0080-\uffff0-9.])(class)(?![A-Za-z_$\u0080-\uffff0-9])\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)",
+          "end": "(?=\\{)|$",
+          "beginCaptures": {
+            "1": {
+              "name": "storage.type.class.ninja"
+            },
+            "2": {
+              "name": "entity.name.type.class.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#comments"
+            },
+            {
+              "include": "#annotation"
+            },
+            {
+              "name": "meta.type.parameters.ninja",
+              "begin": "<",
+              "end": ">",
+              "beginCaptures": {
+                "0": {
+                  "name": "punctuation.definition.typeparameters.begin.ninja"
+                }
+              },
+              "endCaptures": {
+                "0": {
+                  "name": "punctuation.definition.typeparameters.end.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#variance"
+                },
+                {
+                  "include": "#type"
+                }
+              ]
+            },
+            {
+              "include": "#parameter-list"
+            },
+            {
+              "name": "meta.supertypes.ninja",
+              "begin": "(:)(?!:)",
+              "end": "(?=\\{)|$",
+              "beginCaptures": {
+                "1": {
+                  "name": "punctuation.separator.colon.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#comments"
+                },
+                {
+                  "include": "#paren-group"
+                },
+                {
+                  "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:by|where)(?![A-Za-z_$\u0080-\uffff0-9])",
+                  "name": "keyword.operator.expression.ninja"
+                },
+                {
+                  "include": "#type-core"
+                }
+              ]
+            },
+            {
+              "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:by|where)(?![A-Za-z_$\u0080-\uffff0-9])",
+              "name": "keyword.operator.expression.ninja"
+            }
+          ]
+        },
+        {
+          "name": "meta.class.model.declaration.ninja",
+          "begin": "(?<![A-Za-z_$\u0080-\uffff0-9.])(modelclass)(?![A-Za-z_$\u0080-\uffff0-9])\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)",
+          "end": "(?=\\{)|$",
+          "beginCaptures": {
+            "1": {
+              "name": "storage.type.class.model.ninja"
+            },
+            "2": {
+              "name": "entity.name.type.class.model.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#comments"
+            },
+            {
+              "include": "#annotation"
+            },
+            {
+              "name": "meta.type.parameters.ninja",
+              "begin": "<",
+              "end": ">",
+              "beginCaptures": {
+                "0": {
+                  "name": "punctuation.definition.typeparameters.begin.ninja"
+                }
+              },
+              "endCaptures": {
+                "0": {
+                  "name": "punctuation.definition.typeparameters.end.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#variance"
+                },
+                {
+                  "include": "#type"
+                }
+              ]
+            },
+            {
+              "include": "#parameter-list"
+            },
+            {
+              "name": "meta.supertypes.ninja",
+              "begin": "(:)(?!:)",
+              "end": "(?=\\{)|$",
+              "beginCaptures": {
+                "1": {
+                  "name": "punctuation.separator.colon.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#comments"
+                },
+                {
+                  "include": "#paren-group"
+                },
+                {
+                  "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:by|where)(?![A-Za-z_$\u0080-\uffff0-9])",
+                  "name": "keyword.operator.expression.ninja"
+                },
+                {
+                  "include": "#type-core"
+                }
+              ]
+            },
+            {
+              "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:by|where)(?![A-Za-z_$\u0080-\uffff0-9])",
+              "name": "keyword.operator.expression.ninja"
+            }
+          ]
+        },
+        {
+          "name": "meta.interface.declaration.ninja",
+          "begin": "(?<![A-Za-z_$\u0080-\uffff0-9.])(interface)(?![A-Za-z_$\u0080-\uffff0-9])\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)",
+          "end": "(?=\\{)|$",
+          "beginCaptures": {
+            "1": {
+              "name": "storage.type.interface.ninja"
+            },
+            "2": {
+              "name": "entity.name.type.interface.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#comments"
+            },
+            {
+              "include": "#annotation"
+            },
+            {
+              "name": "meta.type.parameters.ninja",
+              "begin": "<",
+              "end": ">",
+              "beginCaptures": {
+                "0": {
+                  "name": "punctuation.definition.typeparameters.begin.ninja"
+                }
+              },
+              "endCaptures": {
+                "0": {
+                  "name": "punctuation.definition.typeparameters.end.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#variance"
+                },
+                {
+                  "include": "#type"
+                }
+              ]
+            },
+            {
+              "include": "#parameter-list"
+            },
+            {
+              "name": "meta.supertypes.ninja",
+              "begin": "(:)(?!:)",
+              "end": "(?=\\{)|$",
+              "beginCaptures": {
+                "1": {
+                  "name": "punctuation.separator.colon.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#comments"
+                },
+                {
+                  "include": "#paren-group"
+                },
+                {
+                  "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:by|where)(?![A-Za-z_$\u0080-\uffff0-9])",
+                  "name": "keyword.operator.expression.ninja"
+                },
+                {
+                  "include": "#type-core"
+                }
+              ]
+            },
+            {
+              "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:by|where)(?![A-Za-z_$\u0080-\uffff0-9])",
+              "name": "keyword.operator.expression.ninja"
+            }
+          ]
+        },
+        {
+          "name": "meta.enum.declaration.ninja",
+          "begin": "(?<![A-Za-z_$\u0080-\uffff0-9.])(enum)(?![A-Za-z_$\u0080-\uffff0-9])\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)",
+          "end": "(?=\\{)|$",
+          "beginCaptures": {
+            "1": {
+              "name": "storage.type.enum.ninja"
+            },
+            "2": {
+              "name": "entity.name.type.enum.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#comments"
+            },
+            {
+              "include": "#annotation"
+            },
+            {
+              "name": "meta.type.parameters.ninja",
+              "begin": "<",
+              "end": ">",
+              "beginCaptures": {
+                "0": {
+                  "name": "punctuation.definition.typeparameters.begin.ninja"
+                }
+              },
+              "endCaptures": {
+                "0": {
+                  "name": "punctuation.definition.typeparameters.end.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#variance"
+                },
+                {
+                  "include": "#type"
+                }
+              ]
+            },
+            {
+              "include": "#parameter-list"
+            },
+            {
+              "name": "meta.supertypes.ninja",
+              "begin": "(:)(?!:)",
+              "end": "(?=\\{)|$",
+              "beginCaptures": {
+                "1": {
+                  "name": "punctuation.separator.colon.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#comments"
+                },
+                {
+                  "include": "#paren-group"
+                },
+                {
+                  "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:by|where)(?![A-Za-z_$\u0080-\uffff0-9])",
+                  "name": "keyword.operator.expression.ninja"
+                },
+                {
+                  "include": "#type-core"
+                }
+              ]
+            },
+            {
+              "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:by|where)(?![A-Za-z_$\u0080-\uffff0-9])",
+              "name": "keyword.operator.expression.ninja"
+            }
+          ]
+        },
+        {
+          "name": "meta.object.declaration.ninja",
+          "begin": "(?<![A-Za-z_$\u0080-\uffff0-9.])(object)(?![A-Za-z_$\u0080-\uffff0-9])\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)",
+          "end": "(?=\\{)|$",
+          "beginCaptures": {
+            "1": {
+              "name": "storage.type.object.ninja"
+            },
+            "2": {
+              "name": "entity.name.type.object.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#comments"
+            },
+            {
+              "include": "#annotation"
+            },
+            {
+              "name": "meta.type.parameters.ninja",
+              "begin": "<",
+              "end": ">",
+              "beginCaptures": {
+                "0": {
+                  "name": "punctuation.definition.typeparameters.begin.ninja"
+                }
+              },
+              "endCaptures": {
+                "0": {
+                  "name": "punctuation.definition.typeparameters.end.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#variance"
+                },
+                {
+                  "include": "#type"
+                }
+              ]
+            },
+            {
+              "include": "#parameter-list"
+            },
+            {
+              "name": "meta.supertypes.ninja",
+              "begin": "(:)(?!:)",
+              "end": "(?=\\{)|$",
+              "beginCaptures": {
+                "1": {
+                  "name": "punctuation.separator.colon.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#comments"
+                },
+                {
+                  "include": "#paren-group"
+                },
+                {
+                  "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:by|where)(?![A-Za-z_$\u0080-\uffff0-9])",
+                  "name": "keyword.operator.expression.ninja"
+                },
+                {
+                  "include": "#type-core"
+                }
+              ]
+            },
+            {
+              "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:by|where)(?![A-Za-z_$\u0080-\uffff0-9])",
+              "name": "keyword.operator.expression.ninja"
+            }
+          ]
+        }
+      ]
+    },
+    "function-declaration": {
+      "name": "meta.function.ninja",
+      "begin": "(?<![A-Za-z_$\u0080-\uffff0-9.])(fun)(?![A-Za-z_$\u0080-\uffff0-9])(?:\\s*(<(?:[^<>]|<(?:[^<>]|<[^<>]*>)*>)*>))?(?:\\s*([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?:<(?:[^<>]|<(?:[^<>]|<[^<>]*>)*>)*>)?\\??)(?:(\\.)|\\s+(?=[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?:\\s*[(<:=]|\\s*$))))?(?:\\s*([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*))?",
+      "end": "(?=\\{)|(?==)|;|$",
+      "beginCaptures": {
+        "1": {
+          "name": "storage.type.function.ninja"
+        },
+        "2": {
+          "patterns": [
+            {
+              "include": "#generics-inline"
+            }
+          ]
+        },
+        "3": {
+          "patterns": [
+            {
+              "include": "#type"
+            }
+          ]
+        },
+        "4": {
+          "name": "punctuation.accessor.ninja"
+        },
+        "5": {
+          "name": "entity.name.function.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#comments"
+        },
+        {
+          "include": "#parameter-list"
+        },
+        {
+          "name": "meta.return-type.ninja",
+          "begin": "(:)(?!:)\\s*",
+          "end": "(?=[={;])|$",
+          "beginCaptures": {
+            "1": {
+              "name": "punctuation.separator.colon.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#comments"
+            },
+            {
+              "include": "#type"
+            }
+          ]
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])where(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "keyword.operator.expression.ninja"
+        }
+      ]
+    },
+    "variable-declaration": {
+      "name": "meta.variable.declaration.ninja",
+      "begin": "(?<![A-Za-z_$\u0080-\uffff0-9.])(val|var|let)(?![A-Za-z_$\u0080-\uffff0-9])(?:\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*))?",
+      "end": "(?==)|;|(?=\\})|$",
+      "beginCaptures": {
+        "1": {
+          "name": "storage.type.ninja"
+        },
+        "2": {
+          "patterns": [
+            {
+              "match": "(?<![\\w$])[A-Z][A-Z0-9_]+(?![\\w$])",
+              "name": "variable.other.constant.ninja"
+            },
+            {
+              "match": ".+",
+              "name": "variable.other.definition.ninja"
+            }
+          ]
+        }
+      },
+      "patterns": [
+        {
+          "include": "#comments"
+        },
+        {
+          "include": "#type-annotation"
+        }
+      ]
+    },
+    "const-declaration": {
+      "name": "meta.variable.declaration.ninja",
+      "begin": "(?<![A-Za-z_$\u0080-\uffff0-9.])(const)(?![A-Za-z_$\u0080-\uffff0-9])(?:\\s+(val|var|let)(?![A-Za-z_$\u0080-\uffff0-9]))?(?:\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*))?",
+      "end": "(?==)|;|(?=\\})|$",
+      "beginCaptures": {
+        "1": {
+          "name": "storage.modifier.const.ninja"
+        },
+        "2": {
+          "name": "storage.type.ninja"
+        },
+        "3": {
+          "name": "variable.other.constant.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#comments"
+        },
+        {
+          "include": "#type-annotation"
+        }
+      ]
+    },
+    "constructor-declaration": {
+      "name": "meta.constructor.ninja",
+      "begin": "(?<![A-Za-z_$\u0080-\uffff0-9.])(constructor)(?![A-Za-z_$\u0080-\uffff0-9])",
+      "end": "(?=\\{)|$",
+      "beginCaptures": {
+        "1": {
+          "name": "storage.type.function.constructor.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#comments"
+        },
+        {
+          "include": "#parameter-list"
+        },
+        {
+          "begin": "(:)(?!:)",
+          "end": "(?=\\{)|$",
+          "beginCaptures": {
+            "1": {
+              "name": "punctuation.separator.colon.ninja"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#comments"
+            },
+            {
+              "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:this|super)(?![A-Za-z_$\u0080-\uffff0-9])",
+              "name": "variable.language.ninja"
+            },
+            {
+              "include": "#paren-group"
+            }
+          ]
+        }
+      ]
+    },
+    "accessor": {
+      "match": "^\\s*(get|set)(?![\\w$])(?=\\s*(?:\\(|\\{|=|;|$))",
+      "captures": {
+        "1": {
+          "name": "storage.type.function.accessor.ninja"
+        }
+      }
+    },
+    "property-declaration": {
+      "name": "meta.property.declaration.ninja",
+      "begin": "^\\s*([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)\\s*(:)(?!:)\\s*",
+      "end": "(?==)|;|(?=\\})|$",
+      "beginCaptures": {
+        "1": {
+          "name": "variable.other.property.ninja"
+        },
+        "2": {
+          "name": "punctuation.separator.colon.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#comments"
+        },
+        {
+          "include": "#type"
+        }
+      ]
+    },
+    "named-argument": {
+      "match": "(?:(?<=[(,])|^)\\s*([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)\\s*(:)(?!:)",
+      "captures": {
+        "1": {
+          "name": "variable.parameter.named.ninja"
+        },
+        "2": {
+          "name": "punctuation.separator.colon.ninja"
+        }
+      }
+    },
+    "lambda": {
+      "name": "meta.lambda.ninja",
+      "begin": "(\\{)\\s*((?:[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?:\\s*:\\s*[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?:\\.[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)*(?:<(?:[^<>]|<(?:[^<>]|<[^<>]*>)*>)*>)?\\??)?\\s*,\\s*)*[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?:\\s*:\\s*[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?:\\.[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)*(?:<(?:[^<>]|<(?:[^<>]|<[^<>]*>)*>)*>)?\\??)?)\\s*(->)",
+      "end": "\\}",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.block.begin.ninja"
+        },
+        "2": {
+          "patterns": [
+            {
+              "include": "#comments"
+            },
+            {
+              "match": "[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?=\\s*(?::|,|$))",
+              "name": "variable.parameter.ninja"
+            },
+            {
+              "begin": "(:)",
+              "end": "(?=,|$)",
+              "beginCaptures": {
+                "1": {
+                  "name": "punctuation.separator.colon.ninja"
+                }
+              },
+              "patterns": [
+                {
+                  "include": "#type"
+                }
+              ]
+            },
+            {
+              "match": ",",
+              "name": "punctuation.separator.comma.ninja"
+            }
+          ]
+        },
+        "3": {
+          "name": "storage.type.function.arrow.ninja"
+        }
+      },
+      "endCaptures": {
+        "0": {
+          "name": "punctuation.definition.block.end.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "$self"
+        }
+      ]
+    },
+    "block": {
+      "name": "meta.block.ninja",
+      "begin": "\\{",
+      "end": "\\}",
+      "beginCaptures": {
+        "0": {
+          "name": "punctuation.definition.block.begin.ninja"
+        }
+      },
+      "endCaptures": {
+        "0": {
+          "name": "punctuation.definition.block.end.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "$self"
+        }
+      ]
+    },
+    "paren-group": {
+      "name": "meta.group.ninja",
+      "begin": "\\(",
+      "end": "\\)",
+      "beginCaptures": {
+        "0": {
+          "name": "punctuation.section.group.begin.ninja"
+        }
+      },
+      "endCaptures": {
+        "0": {
+          "name": "punctuation.section.group.end.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#named-argument"
+        },
+        {
+          "include": "#expression"
+        }
+      ]
+    },
+    "bracket-group": {
+      "name": "meta.index.ninja",
+      "begin": "\\[",
+      "end": "\\]",
+      "beginCaptures": {
+        "0": {
+          "name": "punctuation.section.brackets.begin.ninja"
+        }
+      },
+      "endCaptures": {
+        "0": {
+          "name": "punctuation.section.brackets.end.ninja"
+        }
+      },
+      "patterns": [
+        {
+          "include": "#expression"
+        }
+      ]
+    },
+    "type-test": {
+      "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(is|as)(?![A-Za-z_$\u0080-\uffff0-9])(\\?)?\\s+([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?:\\.[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)*(?:<(?:[^<>]|<(?:[^<>]|<[^<>]*>)*>)*>)?\\??)",
+      "captures": {
+        "1": {
+          "name": "keyword.operator.expression.ninja"
+        },
+        "2": {
+          "name": "keyword.operator.nullable.ninja"
+        },
+        "3": {
+          "patterns": [
+            {
+              "include": "#type"
+            }
+          ]
+        }
+      }
+    },
+    "member-access": {
+      "patterns": [
+        {
+          "match": "(\\?\\.|(?<!\\.)\\.(?!\\.))\\s*([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)(?=\\s*(?:<(?:[^<>]|<(?:[^<>]|<[^<>]*>)*>)*>)?\\s*[({])",
+          "name": "meta.function-call.ninja",
+          "captures": {
+            "1": {
+              "name": "punctuation.accessor.ninja"
+            },
+            "2": {
+              "name": "entity.name.function.ninja"
+            }
+          }
+        },
+        {
+          "match": "(\\?\\.|(?<!\\.)\\.(?!\\.))\\s*([A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*)",
+          "captures": {
+            "1": {
+              "name": "punctuation.accessor.ninja"
+            },
+            "2": {
+              "patterns": [
+                {
+                  "match": "(?<![\\w$])[A-Z][A-Z0-9_]+(?![\\w$])",
+                  "name": "variable.other.constant.ninja"
+                },
+                {
+                  "match": ".+",
+                  "name": "variable.other.property.ninja"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "calls": {
+      "patterns": [
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:printor|listOf)(?![A-Za-z_$\u0080-\uffff0-9])(?=\\s*\\()",
+          "name": "support.function.builtin.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:collections|pairs|priorityqueue|queue|ringbuffer|search|sets|sorting|stack|objects|file|bitset|complex|fraction|math|random|shape|circle|rectangle|angleUnit|vector2|os|chars|jsonbuilder|stringbuilder)(?![A-Za-z_$\u0080-\uffff0-9])(?=\\s*[.(])",
+          "name": "support.class.stdlib.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])[A-Z][A-Z0-9_]+(?![A-Za-z_$\u0080-\uffff0-9])",
+          "name": "variable.other.constant.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])[A-Z][A-Za-z_$\u0080-\uffff0-9]*(?=\\s*(?:<(?:[^<>]|<(?:[^<>]|<[^<>]*>)*>)*>)?\\s*[({])",
+          "name": "entity.name.type.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])[A-Za-z_$\u0080-\uffff][A-Za-z_$\u0080-\uffff0-9]*(?=\\s*(?:<(?:[^<>]|<(?:[^<>]|<[^<>]*>)*>)*>)?\\s*[({])",
+          "name": "entity.name.function.ninja"
+        },
+        {
+          "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])[A-Z][A-Za-z_$\u0080-\uffff0-9]*",
+          "name": "entity.name.type.ninja"
+        }
+      ]
+    },
+    "types-builtin": {
+      "match": "(?<![A-Za-z_$\u0080-\uffff0-9.])(?:any|str|int32|int64|int|float|bool|unit|void|object)(?![A-Za-z_$\u0080-\uffff0-9])",
+      "name": "storage.type.primitive.ninja"
+    },
+    "operators": {
+      "patterns": [
+        {
+          "match": "->|=>",
+          "name": "storage.type.function.arrow.ninja"
+        },
+        {
+          "match": "\\?:",
+          "name": "keyword.operator.elvis.ninja"
+        },
+        {
+          "match": "::",
+          "name": "keyword.operator.reference.ninja"
+        },
+        {
+          "match": "\\.\\.",
+          "name": "keyword.operator.range.ninja"
+        },
+        {
+          "match": "<<|>>",
+          "name": "keyword.operator.bitwise.shift.ninja"
+        },
+        {
+          "match": "==|!=|<=|>=|<|>",
+          "name": "keyword.operator.comparison.ninja"
+        },
+        {
+          "match": "&&|\\|\\||!(?!=)",
+          "name": "keyword.operator.logical.ninja"
+        },
+        {
+          "match": "&|\\||\\^|~",
+          "name": "keyword.operator.bitwise.ninja"
+        },
+        {
+          "match": "\\+=|-=|\\*=|/=|%=",
+          "name": "keyword.operator.assignment.compound.ninja"
+        },
+        {
+          "match": "=(?!=)",
+          "name": "keyword.operator.assignment.ninja"
+        },
+        {
+          "match": "[+\\-*/%]",
+          "name": "keyword.operator.arithmetic.ninja"
+        },
+        {
+          "match": "\\?",
+          "name": "keyword.operator.ternary.ninja"
+        },
+        {
+          "match": ":",
+          "name": "punctuation.separator.colon.ninja"
+        },
+        {
+          "match": ",",
+          "name": "punctuation.separator.comma.ninja"
+        },
+        {
+          "match": ";",
+          "name": "punctuation.terminator.statement.ninja"
+        },
+        {
+          "match": "\\.",
+          "name": "punctuation.accessor.ninja"
+        }
+      ]
+    },
+    "expression": {
+      "patterns": [
+        {
+          "include": "#comments"
+        },
+        {
+          "include": "#strings"
+        },
+        {
+          "include": "#numbers"
+        },
+        {
+          "include": "#annotation"
+        },
+        {
+          "include": "#lambda"
+        },
+        {
+          "include": "#block"
+        },
+        {
+          "include": "#paren-group"
+        },
+        {
+          "include": "#bracket-group"
+        },
+        {
+          "include": "#type-test"
+        },
+        {
+          "include": "#modifiers"
+        },
+        {
+          "include": "#keywords"
+        },
+        {
+          "include": "#language-constants"
+        },
+        {
+          "include": "#member-access"
+        },
+        {
+          "include": "#calls"
+        },
+        {
+          "include": "#types-builtin"
+        },
+        {
+          "include": "#operators"
+        }
+      ]
+    }
+  }
+}
