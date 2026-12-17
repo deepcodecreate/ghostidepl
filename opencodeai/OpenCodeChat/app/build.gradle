@@ -22,6 +22,6 @@ android {
 
 dependencies {
   compileOnly fileTree(dir: 'libs', include: ['*.jar', '*.aar'])
-  compileOnly 'androidx.appcompat:appcompat:1.8.0-alpha01'
+  implementation 'androidx.appcompat:appcompat:1.8.0-alpha01'
   implementation 'com.google.android.material:material:1.14.0'
 }

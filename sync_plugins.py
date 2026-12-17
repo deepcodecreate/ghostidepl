@@ -3,8 +3,9 @@ import urllib.request
 import os
 import sys
 
-REPO_OWNER = "HanzoDev30"
-REPO_NAME = "plugins"
+REPO_OWNER = "deepcodecreate"
+REPO_NAME = "ghostidepl"
+OLD_REPOS = ("RealGhost33/plugins", "HanzoDev30/plugins")
 BRANCH = "main"
 API_BASE = f"https://api.github.com/repos/{REPO_OWNER}/{REPO_NAME}/contents"
 RAW_BASE = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/{BRANCH}"
@@ -12,7 +13,11 @@ JSON_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "open.json"
 
 
 def github_api(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Python"})
+    headers = {"User-Agent": "Python"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req) as resp:
         return json.loads(resp.read().decode())
 
@@ -27,6 +32,15 @@ def main():
             local_data = json.load(f)
     else:
         local_data = []
+
+    target = f"{REPO_OWNER}/{REPO_NAME}"
+    for entry in local_data:
+        for key in ("icon", "doc", "gplfile", "source"):
+            value = entry.get(key)
+            if isinstance(value, str):
+                for old in OLD_REPOS:
+                    value = value.replace(old, target)
+                entry[key] = value
 
     existing = get_existing_names(local_data)
     contents = github_api(API_BASE)

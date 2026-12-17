@@ -1,394 +1,394 @@
 [
   {
     "name": "CodeSnap",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/CodeSnap/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/CodeSnap/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/CodeSnap/codesnap.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/CodeSnap/CodeSnapGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/CodeSnap/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/CodeSnap/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/CodeSnap/codesnap.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/CodeSnap/CodeSnapGhostPlugin"
   },
   {
     "name": "LivePreview",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/LivePreview/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/LivePreview/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/LivePreview/app-debug.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/LivePreview/LivePreviewGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/LivePreview/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/LivePreview/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/LivePreview/app-debug.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/LivePreview/LivePreviewGhostPlugin"
   },
   {
     "name": "SvgToPng",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/SvgToPng/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/SvgToPng/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/SvgToPng/svgtopng.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/SvgToPng/SvgToPngGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/SvgToPng/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/SvgToPng/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/SvgToPng/svgtopng.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/SvgToPng/SvgToPngGhostPlugin"
   },
   {
     "name": "VolumeCursor",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/VolumeCursor/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/VolumeCursor/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/VolumeCursor/VolumeCursor.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/VolumeCursor/GhostVolumeCursor"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/VolumeCursor/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/VolumeCursor/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/VolumeCursor/VolumeCursor.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/VolumeCursor/GhostVolumeCursor"
   },
   {
     "name": "androidbuilderforir",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/androidbuilderforir/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/androidbuilderforir/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/androidbuilderforir/androidbuilderir.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/androidbuilderforir/AndroidBuilderPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/androidbuilderforir/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/androidbuilderforir/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/androidbuilderforir/androidbuilderir.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/androidbuilderforir/AndroidBuilderPlugin"
   },
   {
     "name": "androidiconview",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/androidiconview/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/androidiconview/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/androidiconview/Androidresourceviewer.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/androidiconview/JavaIconsGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/androidiconview/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/androidiconview/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/androidiconview/Androidresourceviewer.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/androidiconview/JavaIconsGhostPlugin"
   },
   {
     "name": "angular",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/angular/angular.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/angular/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/angular/angularlsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/angular/test"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/angular/angular.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/angular/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/angular/angularlsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/angular/test"
   },
   {
     "name": "arduino",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/arduino/arduino.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/arduino/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/arduino/arduinolsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/arduino/ArduinoLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/arduino/arduino.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/arduino/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/arduino/arduinolsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/arduino/ArduinoLspGhostPlugin"
   },
   {
     "name": "astro",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/astro/astro.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/astro/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/astro/astrolsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/astro/test"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/astro/astro.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/astro/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/astro/astrolsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/astro/test"
   },
   {
     "name": "autorenametag",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/autorenametag/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/autorenametag/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/autorenametag/autotagrename.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/autorenametag/AutoRenameTagGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/autorenametag/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/autorenametag/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/autorenametag/autotagrename.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/autorenametag/AutoRenameTagGhostPlugin"
   },
   {
     "name": "beardedicon",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/beardedicon/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/beardedicon/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/beardedicon/bearded.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/beardedicon/bearded-icon"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/beardedicon/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/beardedicon/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/beardedicon/bearded.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/beardedicon/bearded-icon"
   },
   {
     "name": "bootstrap",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/bootstrap/bootstrap.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/bootstrap/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/bootstrap/bootstraplsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/bootstrap/test"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/bootstrap/bootstrap.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/bootstrap/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/bootstrap/bootstraplsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/bootstrap/test"
   },
   {
     "name": "clang",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/clang/c-cpp.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/clang/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/clang/cpplsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/clang/CCLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/clang/c-cpp.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/clang/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/clang/cpplsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/clang/CCLspGhostPlugin"
   },
   {
     "name": "composer",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/composer/composer.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/composer/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/composer/composer.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/composer/ComposerGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/composer/composer.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/composer/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/composer/composer.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/composer/ComposerGhostPlugin"
   },
   {
     "name": "composerlsp",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/composerlsp/composerlsp.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/composerlsp/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/composerlsp/app-debug.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/composerlsp/test-project"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/composerlsp/composerlsp.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/composerlsp/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/composerlsp/app-debug.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/composerlsp/test-project"
   },
   {
     "name": "css",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/css/css.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/css/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/css/csslsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/css/CssLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/css/css.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/css/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/css/csslsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/css/CssLspGhostPlugin"
   },
   {
     "name": "csspeek",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/csspeek/csspeek.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/csspeek/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/csspeek/csspeek.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/csspeek/test"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/csspeek/csspeek.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/csspeek/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/csspeek/csspeek.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/csspeek/test"
   },
   {
     "name": "csv",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/csv/csv.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/csv/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/csv/csvviewer.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/csv/test"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/csv/csv.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/csv/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/csv/csvviewer.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/csv/test"
   },
   {
     "name": "docker",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/docker/docker.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/docker/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/docker/dockerlsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/docker/DockerLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/docker/docker.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/docker/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/docker/dockerlsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/docker/DockerLspGhostPlugin"
   },
   {
     "name": "gitclone",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/gitclone/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/gitclone/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/gitclone/gitclone.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/gitclone/GitCloneGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/gitclone/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/gitclone/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/gitclone/gitclone.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/gitclone/GitCloneGhostPlugin"
   },
   {
     "name": "glsllsp",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/glsllsp/glsllsp.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/glsllsp/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/glsllsp/glsllsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/glsllsp/test"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/glsllsp/glsllsp.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/glsllsp/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/glsllsp/glsllsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/glsllsp/test"
   },
   {
     "name": "go",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/go/go.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/go/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/go/golsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/go/GoLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/go/go.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/go/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/go/golsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/go/GoLspGhostPlugin"
   },
   {
     "name": "haskell",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/haskell/haskell.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/haskell/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/haskell/haskelllsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/haskell/HaskellLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/haskell/haskell.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/haskell/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/haskell/haskelllsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/haskell/HaskellLspGhostPlugin"
   },
   {
     "name": "htmliconviews",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/htmliconviews/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/htmliconviews/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/htmliconviews/htmliconviewer.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/htmliconviews/HtmlIconView"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/htmliconviews/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/htmliconviews/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/htmliconviews/htmliconviewer.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/htmliconviews/HtmlIconView"
   },
   {
     "name": "jadx",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/jadx/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/jadx/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/jadx/JadxDecompiler.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/jadx/JadxProject"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/jadx/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/jadx/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/jadx/JadxDecompiler.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/jadx/JadxProject"
   },
   {
     "name": "javalsp",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/javalsp/java.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/javalsp/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/javalsp/javalsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/javalsp/JavaLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/javalsp/java.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/javalsp/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/javalsp/javalsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/javalsp/JavaLspGhostPlugin"
   },
   {
     "name": "json",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/json/json.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/json/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/json/jsonlsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/json/JsonLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/json/json.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/json/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/json/jsonlsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/json/JsonLspGhostPlugin"
   },
   {
     "name": "jsontocode",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/jsontocode/json.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/jsontocode/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/jsontocode/jsontocode.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/jsontocode/JsonToCodePlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/jsontocode/json.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/jsontocode/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/jsontocode/jsontocode.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/jsontocode/JsonToCodePlugin"
   },
   {
     "name": "kmplsp",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/kmplsp/kmplsp.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/kmplsp/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/kmplsp/kmplsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/kmplsp/test-project"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/kmplsp/kmplsp.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/kmplsp/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/kmplsp/kmplsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/kmplsp/test-project"
   },
   {
     "name": "kotlin",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/kotlin/kotlin.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/kotlin/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/kotlin/myktlsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/kotlin/KotlinLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/kotlin/kotlin.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/kotlin/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/kotlin/myktlsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/kotlin/KotlinLspGhostPlugin"
   },
   {
     "name": "latteicon",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/latteicon/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/latteicon/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/latteicon/latte-icon.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/latteicon/latte-icon"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/latteicon/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/latteicon/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/latteicon/latte-icon.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/latteicon/latte-icon"
   },
   {
     "name": "lua",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/lua/lua.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/lua/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/lua/lualsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/lua/LuaLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/lua/lua.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/lua/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/lua/lualsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/lua/LuaLspGhostPlugin"
   },
   {
     "name": "markdown",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/markdown/markdown.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/markdown/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/markdown/markdownlsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/markdown/MarkdownLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/markdown/markdown.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/markdown/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/markdown/markdownlsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/markdown/MarkdownLspGhostPlugin"
   },
   {
     "name": "materialicon",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/materialicon/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/materialicon/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/materialicon/materialicons.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/materialicon/MaterialIconPack"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/materialicon/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/materialicon/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/materialicon/materialicons.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/materialicon/MaterialIconPack"
   },
   {
     "name": "mochaicon",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/mochaicon/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/mochaicon/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/mochaicon/mocha-icon.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/mochaicon/mocha-icon"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/mochaicon/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/mochaicon/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/mochaicon/mocha-icon.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/mochaicon/mocha-icon"
   },
   {
     "name": "nodeui",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/nodeui/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/nodeui/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/nodeui/nodeui.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/nodeui/NodeUiGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/nodeui/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/nodeui/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/nodeui/nodeui.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/nodeui/NodeUiGhostPlugin"
   },
   {
     "name": "opencodeai",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/opencodeai/ai.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/opencodeai/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/opencodeai/opencode.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/opencodeai/OpenCodeChat"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/opencodeai/ai.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/opencodeai/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/opencodeai/opencode.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/opencodeai/OpenCodeChat"
   },
   {
     "name": "perl",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/perl/perl.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/perl/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/perl/perllsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/perl/PerlLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/perl/perl.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/perl/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/perl/perllsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/perl/PerlLspGhostPlugin"
   },
   {
     "name": "php",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/php/php.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/php/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/php/phplsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/php/PhpLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/php/php.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/php/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/php/phplsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/php/PhpLspGhostPlugin"
   },
   {
     "name": "pipui",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/pipui/pip.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/pipui/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/pipui/pipui.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/pipui/PipUiGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/pipui/pip.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/pipui/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/pipui/pipui.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/pipui/PipUiGhostPlugin"
   },
   {
     "name": "powershell",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/powershell/powershell.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/powershell/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/powershell/powershelllsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/powershell/PowerShellLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/powershell/powershell.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/powershell/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/powershell/powershelllsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/powershell/PowerShellLspGhostPlugin"
   },
   {
     "name": "python ty lang server",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/python ty lang server/ty.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/python ty lang server/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/python ty lang server/tylsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/python ty lang server/test"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/python ty lang server/ty.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/python ty lang server/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/python ty lang server/tylsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/python ty lang server/test"
   },
   {
     "name": "qml",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/qml/qmlicon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/qml/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/qml/qmllsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/qml/QmlLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/qml/qmlicon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/qml/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/qml/qmllsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/qml/QmlLspGhostPlugin"
   },
   {
     "name": "r",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/r/r.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/r/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/r/rlsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/r/RLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/r/r.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/r/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/r/rlsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/r/RLspGhostPlugin"
   },
   {
     "name": "react",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/react/react.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/react/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/react/reactlsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/react/test"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/react/react.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/react/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/react/reactlsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/react/test"
   },
   {
     "name": "ruby",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/ruby/ruby.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/ruby/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/ruby/rubylsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/ruby/RubyLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/ruby/ruby.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/ruby/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/ruby/rubylsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/ruby/RubyLspGhostPlugin"
   },
   {
     "name": "rust",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/rust/rust.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/rust/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/rust/rustlsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/rust/RustLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/rust/rust.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/rust/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/rust/rustlsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/rust/RustLspGhostPlugin"
   },
   {
     "name": "shell",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/shell/shell.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/shell/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/shell/shelllsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/shell/ShellLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/shell/shell.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/shell/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/shell/shelllsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/shell/ShellLspGhostPlugin"
   },
   {
     "name": "svelte",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/svelte/svelte.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/svelte/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/svelte/sveltelsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/svelte/SvelteLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/svelte/svelte.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/svelte/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/svelte/sveltelsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/svelte/SvelteLspGhostPlugin"
   },
   {
     "name": "tailwindcss",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/tailwindcss/tailwind.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/tailwindcss/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/tailwindcss/tailwindcsslsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/tailwindcss/TailwindCssLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/tailwindcss/tailwind.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/tailwindcss/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/tailwindcss/tailwindcsslsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/tailwindcss/TailwindCssLspGhostPlugin"
   },
   {
     "name": "toml",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/toml/tomlicon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/toml/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/toml/tomllsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/toml/TomlLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/toml/tomlicon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/toml/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/toml/tomllsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/toml/TomlLspGhostPlugin"
   },
   {
     "name": "ts",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/ts/ts.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/ts/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/ts/tslsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/ts/TsLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/ts/ts.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/ts/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/ts/tslsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/ts/TsLspGhostPlugin"
   },
   {
     "name": "videoplayer",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/videoplayer/icon.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/videoplayer/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/videoplayer/videoplayer.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/videoplayer/exoplayer"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/videoplayer/icon.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/videoplayer/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/videoplayer/videoplayer.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/videoplayer/exoplayer"
   },
   {
     "name": "vue",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/vue/vue.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/vue/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/vue/vuesupport.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/vue/VueSupportGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/vue/vue.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/vue/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/vue/vuesupport.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/vue/VueSupportGhostPlugin"
   },
   {
     "name": "xml",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/xml/xml.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/xml/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/xml/xmllsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/xml/LemminxLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/xml/xml.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/xml/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/xml/xmllsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/xml/LemminxLspGhostPlugin"
   },
   {
     "name": "yaml",
-    "icon": "https://raw.githubusercontent.com/RealGhost33/plugins/main/yaml/yaml.png",
-    "doc": "https://raw.githubusercontent.com/RealGhost33/plugins/main/yaml/doc.json",
-    "gplfile": "https://raw.githubusercontent.com/RealGhost33/plugins/main/yaml/yamllsp.gpl",
-    "source": "https://github.com/RealGhost33/plugins/tree/main/yaml/YamlLspGhostPlugin"
+    "icon": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/yaml/yaml.png",
+    "doc": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/yaml/doc.json",
+    "gplfile": "https://raw.githubusercontent.com/deepcodecreate/ghostidepl/main/yaml/yamllsp.gpl",
+    "source": "https://github.com/deepcodecreate/ghostidepl/tree/main/yaml/YamlLspGhostPlugin"
   }
 ]
