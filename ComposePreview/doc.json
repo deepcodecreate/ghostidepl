@@ -1,0 +1,8 @@
+{
+  "id": "ir.ghostide.composepreview",
+  "name": "Compose Preview",
+  "version": "1.0.0",
+  "description": "Renders Jetpack Compose @Preview composables inside Ghost IDE. Open a .kt file with @Preview and press Run. \n ## Note \n - req version ghost ide 1.2.0 +",
+  "author": "Ghost IDE",
+  "minHostVersion": 1
+}
